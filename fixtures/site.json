@@ -1,0 +1,24 @@
+{
+  "rack": {
+    "M": {
+      "tare": 18,
+      "plates": 4,
+      "depth": 0.3,
+      "max_stack": 3
+    },
+    "L": {
+      "tare": 22,
+      "plates": 5,
+      "depth": 0.4,
+      "max_stack": 2
+    }
+  },
+  "truck": {
+    "slots": 2,
+    "max_kg": 68,
+    "drops": [
+      "early",
+      "late"
+    ]
+  }
+}

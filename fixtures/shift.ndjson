@@ -1,0 +1,18 @@
+{"cursor": 1, "event": "expected", "values": ["R1", "M", "early"]}
+{"cursor": 2, "event": "expected", "values": ["R2", "M", "late"]}
+{"cursor": 3, "event": "expected", "values": ["R3", "L", "early"]}
+{"cursor": 4, "event": "rfid", "values": ["reader", 1, ["R1", "R2"]]}
+{"cursor": 5, "event": "depth", "values": ["slot1", 1, "outer_only", 0.6]}
+{"cursor": 6, "event": "weigh", "values": ["slot1", 1, 40]}
+{"cursor": 7, "event": "offline", "values": ["reader", 1]}
+{"cursor": 8, "event": "reserve", "values": ["field-A", "R2"]}
+{"cursor": 9, "event": "scan", "values": ["slot2", 2, "R3", 22]}
+{"cursor": 10, "event": "online", "values": ["reader", 2]}
+{"cursor": 11, "event": "rfid_late", "values": ["reader", 1, ["R1", "R2"]]}
+{"cursor": 12, "event": "plate", "values": ["slot1", "R2", "unresolved"]}
+{"cursor": 13, "event": "receive", "values": ["early", "R3", "D3"]}
+{"cursor": 14, "event": "receive", "values": ["late", "R2", "D2"]}
+{"cursor": 15, "event": "correction", "values": ["D2", "R1"]}
+{"cursor": 16, "event": "reuse", "values": ["field-A", "R2"]}
+{"cursor": 17, "event": "stack_order", "values": ["slot1", ["R2", "R1"]]}
+{"cursor": 18, "event": "unstow", "values": ["slot1", "R2", "after_early"]}
